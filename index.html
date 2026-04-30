@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Informe Instalación Eléctrica</title>
+</head>
+<body>
+
+<h2>Informe de trabajo</h2>
+
+<!-- Paso 1 -->
+<label>Nombre y apellidos:</label><br>
+<input type="text" id="nombre"><br><br>
+
+<!-- Paso 2 -->
+<label>Logo de empresa:</label><br>
+<input type="file" id="logo"><br><br>
+
+<!-- Paso 3 -->
+<label>Tarea realizada:</label><br>
+<select id="tarea">
+  <option>Trazado y marcado de cajas, tubos y cuadros</option>
+  <option>Ejecución rozas en paredes y techos</option>
+  <option>Montaje de soportes</option>
+  <option>Colocación tubos y conductos</option>
+  <option>Tendido de cables</option>
+  <option>Identificación y etiquetado</option>
+  <option>Conexionado de cables</option>
+  <option>Instalación de mecanismos</option>
+  <option>Cableado cuadro eléctrico</option>
+  <option>Configuración equipos domóticos</option>
+  <option>Pruebas de continuidad</option>
+  <option>Pruebas de aislamiento</option>
+  <option>Verificación de tierras</option>
+  <option>Programación automatismo</option>
+  <option>Pruebas de funcionamiento</option>
+</select><br><br>
+
+<!-- Paso 4 -->
+<label>Estado:</label><br>
+<select id="estado">
+  <option>25%</option>
+  <option>50%</option>
+  <option>75%</option>
+  <option>Finalizado sin errores</option>
+  <option>Finalizado con errores</option>
+  <option>Finalizado corregido</option>
+</select><br><br>
+
+<!-- Paso 5 -->
+<label>Trabajador:</label><br>
+<input type="text" id="trabajador"><br><br>
+
+<!-- Paso 6 -->
+<label>Fecha:</label><br>
+<input type="date" id="fecha"><br><br>
+
+<!-- Paso 7 -->
+<button onclick="guardar()">Guardar en Excel</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
